@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revision Static Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>HTML & CSS Revision Page</h1>
+    <p>Practice of all major concepts</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#cards">Features</a></li>
+      <li><a href="#form">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="container">
+    <h2>About This Page</h2>
+    <p>
+      This static page is designed to revise key HTML and CSS concepts such as:
+      headings, paragraphs, links, lists, images, forms, buttons, grid layouts,
+      color variables, spacing, and responsive design.
+    </p>
+  </section>
+
+  <section id="cards" class="container">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>HTML Basics</h3>
+        <p>Tags, elements, attributes, lists, links, images, tables.</p>
+      </div>
+      <div class="card">
+        <h3>CSS Styling</h3>
+        <p>Colors, spacing, borders, shadows, rounded corners.</p>
+      </div>
+      <div class="card">
+        <h3>Layout</h3>
+        <p>Flexbox, grid, responsive units, container patterns.</p>
+      </div>
+      <div class="card">
+        <h3>Forms</h3>
+        <p>Input fields, textarea, labels, submit button.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="form" class="container">
+    <h2>Contact Form</h2>
+    <form>
+      <label>Name</label>
+      <input type="text" placeholder="Enter your name" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required />
+
+      <label>Message</label>
+      <textarea rows="4" placeholder="Write something..."></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 HTML & CSS Revision Project</p>
+  </footer>
+
+</body>
+</html>
+
